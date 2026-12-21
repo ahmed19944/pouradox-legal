@@ -21,14 +21,14 @@
 <p>This policy explains what information the Pouradox mobile game ("the game") handles on Android, and why.</p>
 
 <h2>Summary</h2>
-<p>You can play Pouradox offline without creating an account. Your saved game stays on your device. When you are online, the game sends information about play sessions, level attempts and technical problems to Google Firebase. We use these reports to understand difficulty and improve stability. Google also processes purchases, provides advertising services and delivers a setting for a home screen effect.</p>
+<p>You can play Pouradox offline without creating an account. Your saved game stays on your device. Depending on your region and privacy choices, the game may send information about play sessions, level attempts and technical problems to Google Firebase. We use these reports to understand difficulty and improve stability. Google also processes purchases, provides advertising services and may deliver a setting for a home screen effect.</p>
 
 <h2>Your saved game</h2>
 <p>Pouradox stores your progress, best scores, stars, gold, tools, purchase entitlements, transaction IDs and settings on your device. Transaction IDs help prevent duplicate rewards. We do not upload your save file or offer cloud saves. Some progress information also appears in Analytics as described below.</p>
 <p>Clearing app storage or uninstalling removes the local save. Android cloud backup is disabled. You can use <strong>Restore purchases</strong> in the shop to recover eligible one-time purchases after reinstalling.</p>
 
 <h2>Gameplay and technical data (Google Firebase)</h2>
-<p>Firebase starts automatically when you open the game. The game has no separate switch for Analytics, Crashlytics or Remote Config. Ad privacy choices and purchases that remove ads do not turn off these services. If you play offline, some events and crash reports may be stored on your device and sent when you reconnect.</p>
+<p>Pouradox waits for Google's regional privacy check before starting Firebase. Where Google reports that consent is unnecessary and GDPR does not apply, these services can start automatically. Otherwise, only Analytics can start, and only if the Google form records your permission for Analytics storage. If the check fails or you decline Analytics, Firebase collection stays off. You can revisit the form through Ad privacy options where available. Removing ads does not change your privacy choices. If you play offline, some events and crash reports may be stored on your device and sent when you reconnect.</p>
 <ul>
   <li><strong>Google Analytics for Firebase</strong> helps us understand which levels players reach, replay or leave. We record when a level starts and ends, the level and a random attempt ID, how the attempt started and ended, active play time, moves, undos, stars and the furthest levels reached and cleared. Google also processes app activity such as first opens and sessions, an app instance ID, device and app details and approximate location derived from an IP address.</li>
   <li><strong>Firebase Crashlytics</strong> helps us diagnose crashes and freezes. Reports can include error messages, stack traces, recent game events, the last level and play state, session and installation identifiers, app version, operating system, device model and technical information such as available memory.</li>
